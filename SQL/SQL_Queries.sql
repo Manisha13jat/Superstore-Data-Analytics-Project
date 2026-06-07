@@ -36,3 +36,5 @@ for title, query in queries.items():
     print(pd.read_sql_query(query, conn))
 
 conn.close()
+
+
